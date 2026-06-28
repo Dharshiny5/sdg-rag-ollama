@@ -17,36 +17,6 @@ A local, offline Retrieval-Augmented Generation (RAG) pipeline that answers ques
 - [Chroma](https://www.trychroma.com/) — local vector store
 - Python 3.11
 
-## Setup
-
-```bash
-# 1. Create and activate a virtual environment
-py -3.11 -m venv venv
-venv\Scripts\activate   # Windows
-
-# 2. Install dependencies
-pip install -r requirements.txt
-
-# 3. Pull required Ollama models
-ollama pull nomic-embed-text
-ollama pull llama3.2
-
-# 4. Add your SDG PDF documents to the data/ folder
-
-# 5. Run the pipeline
-python rag.py
-```
-
-## Usage
-
-Once running, ask questions directly in the terminal:
-
-```
-Ask a question (type 'exit' to quit): What is SDG 13 about?
-```
-
-Type `exit` to quit.
-
 ## Project structure
 
 ```
